@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <a href="./index.html" class="btn btn-secondary btn-small">← Về trang chủ</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card">
+      <h1>Đăng nhập</h1>
+      <p class="demo-warning">
+        Chỉ để học: tài khoản demo lưu trong localStorage của trình duyệt này, không mã hóa. Không dùng email hay mật khẩu thật.
+      </p>
+
+      <form id="loginForm" autocomplete="off" novalidate>
+        <div class="auth-group">
+          <label for="email" class="field-label">Email giả lập</label>
+          <input type="email" id="email" class="input-dark" placeholder="Ví dụ: khoimay@vidu.com" required>
+        </div>
+
+        <div class="auth-group">
+          <label for="password" class="field-label">Mật khẩu demo</label>
+          <input type="password" id="password" class="input-dark" autocomplete="off" placeholder="Nhập mật khẩu demo" required>
+        </div>
+
+        <p id="loginError" class="auth-error"></p>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Đăng nhập</button>
+      </form>
+
+      <p class="auth-switch">
+        Chưa có tài khoản? <a id="toRegister" href="./register.html">Đăng ký tài khoản Demo</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2027 MindX Cinema · Kho phim hoạt hình giấy phép mở Blender Studio</div>
+  </footer>
+
+  <script src="./scripts/login.js"></script>
+</body>
+</html>

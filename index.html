@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindX Cinema – Kho Phim Học Tập An Toàn & AI Gợi Ý (v2.2)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div id="navAccountArea" class="nav-links"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <div>
+        <span id="heroBadge" class="hero-badge">MindX Cinema v2.2 · Phim thật hợp lệ &amp; An toàn độ tuổi</span>
+        <h1 id="heroTitle" class="hero-title">Khám phá kho phim học tập đa dạng thể loại</h1>
+        <p id="heroDesc" class="hero-desc">
+          Phim truyện Việt Nam chính chủ VTV, phim tài liệu khoa học NASA &amp; National Geographic, Anime bản quyền, hoạt hình hiện đại và phim mở CC BY.
+        </p>
+        <div class="hero-actions">
+          <a id="heroWatchBtn" href="./watch.html?id=1" class="btn btn-primary">Xem ngay</a>
+          <a id="heroInfoBtn" href="./info.html?id=1" class="btn btn-secondary">Chi tiết phim</a>
+        </div>
+      </div>
+      <img id="heroPoster" src="./images/default-poster.svg" alt="Khung hình phim nổi bật" class="hero-poster">
+    </section>
+
+    <div id="apiStatusBanner" class="status-banner hidden" role="status"></div>
+
+    <!-- KHỐI AI FEATURE: GỢI Ý PHIM THEO TÂM TRẠNG (BUỔI 8) -->
+    <section class="ai-panel" aria-label="Gợi ý phim theo tâm trạng">
+      <div class="ai-panel-header">
+        <div>
+          <h2 class="ai-panel-title">Gợi ý phim theo tâm trạng</h2>
+        </div>
+        <span id="aiModeBadge" class="ai-mode-tag">Chế độ Demo (Tự bật khi ô khóa trống)</span>
+      </div>
+
+      <div class="ai-grid-inputs">
+        <div>
+          <label for="aiPasswordInput" class="field-label">Khóa Gemini tạm thời (chỉ lưu trên RAM, đóng trang là mất)</label>
+          <input
+            type="password"
+            id="aiPasswordInput"
+            class="input-dark"
+            autocomplete="off"
+            placeholder="Để trống để dùng Chế độ Demo an toàn">
+        </div>
+
+        <div>
+          <label for="moodInput" class="field-label">Tâm trạng của em hôm nay (gõ tự do hoặc chọn nút nhanh)</label>
+          <input
+            type="text"
+            id="moodInput"
+            class="input-dark"
+            placeholder="Ví dụ: Em muốn xem phim vui nhộn hoặc khám phá vũ trụ...">
+        </div>
+      </div>
+
+      <div class="mood-quick-row">
+        <span class="mood-quick-label">Gợi ý nhanh:</span>
+        <button type="button" class="chip-btn quick-mood-btn" data-mood="Vui vẻ">Vui vẻ</button>
+        <button type="button" class="chip-btn quick-mood-btn" data-mood="Hồi hộp">Hồi hộp</button>
+        <button type="button" class="chip-btn quick-mood-btn" data-mood="Thư giãn">Thư giãn</button>
+        <button type="button" class="chip-btn quick-mood-btn" data-mood="Truyền cảm hứng">Truyền cảm hứng</button>
+      </div>
+
+      <div class="ai-actions-row">
+        <button type="button" id="btnAskAi" class="btn btn-primary">Gợi ý phim theo tâm trạng</button>
+        <button type="button" id="btnDemoMode" class="btn btn-secondary">Chế độ demo</button>
+        <button type="button" id="btnResetMovies" class="btn btn-secondary">Hiện lại tất cả phim</button>
+      </div>
+
+      <div id="aiFeedbackMsg" class="ai-feedback-msg hidden" role="status"></div>
+      <p class="ai-disclaimer">Gợi ý do AI tạo, có thể chưa đúng</p>
+    </section>
+
+    <!-- KHỐI SEARCH VÀ CHỌN THỂ LOẠI -->
+    <section class="toolbar-section" aria-label="Tìm kiếm và lọc thể loại">
+      <label for="searchInput" class="field-label">Tìm kiếm nhanh theo tên phim hoặc chọn thể loại bên dưới</label>
+      <div class="search-row">
+        <input type="text" id="searchInput" class="input-dark" placeholder="Gõ tên phim cần tìm...">
+        <button type="button" id="clearSearchBtn" class="btn btn-secondary">Đặt lại bộ lọc</button>
+      </div>
+      <div id="genreChips" class="genre-chips"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-heading">
+        <h2>Kho phim chọn lọc</h2>
+        <span id="movieCountLabel" class="count-label">Đang tải danh sách phim...</span>
+      </div>
+      <div id="movieCatalogContainer"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Kho phim học tập hợp lệ &amp; lọc độ tuổi tại local (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/home.js"></script>
+  <script src="./scripts/ai-suggest.js"></script>
+</body>
+</html>

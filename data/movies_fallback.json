@@ -1,0 +1,1028 @@
+[
+  {
+    "catalogVersion": "v2.2",
+    "id": "1",
+    "title": "Mùa Hè Năm Ấy",
+    "year": 2026,
+    "runtime": "10 phút",
+    "category": "Phim truyện Việt Nam",
+    "genres": [
+      "Học đường",
+      "Thanh xuân",
+      "Gia đình"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "G_ME0rELK_E",
+    "poster_path": "",
+    "overview": "Bộ phim thanh xuân vườn trường lấy bối cảnh trường cấp 3, xoay quanh nhóm bạn thân lớp 12 với những kỷ niệm học trò trong sáng và kỷ luật học đường.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@VTVGiaiTriOfficial",
+    "credit": "VTV Giải Trí Official · Phim truyền hình Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=G_ME0rELK_E",
+    "casts": [
+      {
+        "name": "Lưu Ly",
+        "role": "Phương"
+      },
+      {
+        "name": "VTV Giải Trí Official",
+        "role": "Nhà phát hành"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "G_ME0rELK_E"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "X5wR5E8Sat8"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 3",
+        "youtubeKey": "vBSt2Dco4SE"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "2",
+    "title": "Căn Nhà Không Mái Che",
+    "year": 2026,
+    "runtime": "16 phút",
+    "category": "Phim truyện Việt Nam",
+    "genres": [
+      "Gia đình",
+      "Đời thường"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "7NNXIaIVbRk",
+    "poster_path": "",
+    "overview": "Câu chuyện gia đình ấm áp về những con người xa lạ cùng chung sống dưới một mái nhà và vượt qua thử thách đời thường bằng sự sẻ chia.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@VTVGiaiTriOfficial",
+    "credit": "VTV Giải Trí Official · Phim truyền hình Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=7NNXIaIVbRk",
+    "casts": [
+      {
+        "name": "Duy Hưng",
+        "role": "Diễn viên"
+      },
+      {
+        "name": "Huyền Lizzie",
+        "role": "Diễn viên"
+      },
+      {
+        "name": "VTV Giải Trí Official",
+        "role": "Nhà phát hành"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "7NNXIaIVbRk"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "9js_UW1nuCA"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "3",
+    "title": "Xóm Nhỏ (Tập 1)",
+    "year": 2026,
+    "runtime": "10 phút",
+    "category": "Phim truyện Việt Nam",
+    "genres": [
+      "Đời thường",
+      "Gia đình",
+      "Hài hước"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "wEKpXJBSMys",
+    "poster_path": "",
+    "overview": "Những câu chuyện gần gũi, dí dỏm về tình làng nghĩa xóm và cuộc sống sinh hoạt thường ngày tại một khu dân cư bình dị.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@VTVGiaiTriOfficial",
+    "credit": "VTV Giải Trí Official · Phim truyền hình Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=wEKpXJBSMys",
+    "casts": [
+      {
+        "name": "VTV Giải Trí Official",
+        "role": "Nhà phát hành"
+      },
+      {
+        "name": "Đài Truyền hình Việt Nam",
+        "role": "Sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "4",
+    "title": "Gia Đình Trái Dấu (Tập 01)",
+    "year": 2025,
+    "runtime": "10 phút",
+    "category": "Phim truyện Việt Nam",
+    "genres": [
+      "Gia đình",
+      "Hài hước"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "lkEjUhrwWZQ",
+    "poster_path": "",
+    "overview": "Câu chuyện hài hước, nhẹ nhàng về những thành viên mang tính cách trái ngược nhau trong cùng một mái ấm gia đình Việt.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@VTVGiaiTriOfficial",
+    "credit": "VTV Giải Trí Official · Phim truyền hình Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=lkEjUhrwWZQ",
+    "casts": [
+      {
+        "name": "VTV Giải Trí Official",
+        "role": "Nhà phát hành"
+      },
+      {
+        "name": "Đài Truyền hình Việt Nam",
+        "role": "Sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "5",
+    "title": "Chúng Ta Của 8 Năm Sau (Tập 1)",
+    "year": 2023,
+    "runtime": "9 phút",
+    "category": "Phim truyện Việt Nam",
+    "genres": [
+      "Thanh xuân",
+      "Truyền cảm hứng"
+    ],
+    "ageRating": "K",
+    "minAge": 10,
+    "youtubeKey": "HAMIakN3NKI",
+    "poster_path": "",
+    "overview": "Hành trình tuổi trẻ đầy nhiệt huyết và ước mơ của bốn người bạn thân Dương, Lâm, Tùng, Nguyệt từ những ngày đầu bước vào đời.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@VTVGiaiTriOfficial",
+    "credit": "VTV Giải Trí Official · Phim truyền hình Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=HAMIakN3NKI",
+    "casts": [
+      {
+        "name": "Đài Truyền hình Việt Nam",
+        "role": "Sản xuất"
+      },
+      {
+        "name": "VTV Giải Trí Official",
+        "role": "Nhà phát hành"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "6",
+    "title": "Cosmic Dawn (NASA+ Original Documentary)",
+    "year": 2025,
+    "runtime": "97 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Khoa học",
+      "Vũ trụ",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "uSMGENDH_QI",
+    "poster_path": "",
+    "overview": "Phim tài liệu gốc của NASA+ kể lại hành trình chế tạo và phóng kính thiên văn không gian James Webb để quan sát những ngôi sao và thiên hà đầu tiên.",
+    "license": "NASA Official Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@NASA",
+    "credit": "NASA · NASA+ Original Documentary",
+    "sourceUrl": "https://www.youtube.com/watch?v=uSMGENDH_QI",
+    "casts": [
+      {
+        "name": "NASA",
+        "role": "Cơ quan Hàng không Vũ trụ Hoa Kỳ"
+      },
+      {
+        "name": "James Webb Space Telescope Team",
+        "role": "Đội ngũ kỹ sư"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "7",
+    "title": "The Artemis Program: Return to the Moon",
+    "year": 2026,
+    "runtime": "43 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Khoa học",
+      "Vũ trụ",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "o6mRLwyDFDY",
+    "poster_path": "",
+    "overview": "Khám phá chương trình Artemis của nhân loại nhằm đưa các phi hành gia trở lại Mặt Trăng và mở đường cho các sứ mệnh thám hiểm không gian sâu.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/watch?v=o6mRLwyDFDY",
+    "credit": "Free Documentary - Space",
+    "sourceUrl": "https://www.youtube.com/watch?v=o6mRLwyDFDY",
+    "casts": [
+      {
+        "name": "Free Documentary - Space",
+        "role": "Nhà phát hành"
+      },
+      {
+        "name": "Artemis Program",
+        "role": "Sứ mệnh Mặt Trăng"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "8",
+    "title": "Jungles: Survival of the Fittest",
+    "year": 2024,
+    "runtime": "47 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Thiên nhiên",
+      "Khám phá",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "Ap8jTCMK3c4",
+    "poster_path": "",
+    "overview": "Tập phim tài liệu thiên nhiên của National Geographic ghi lại sự thích nghi kỳ diệu của các loài sinh vật giữa rừng rậm nhiệt đới.",
+    "license": "Official Free Episode (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@NatGeo",
+    "credit": "National Geographic · Official Full Episode",
+    "sourceUrl": "https://www.youtube.com/watch?v=Ap8jTCMK3c4",
+    "casts": [
+      {
+        "name": "National Geographic",
+        "role": "Đơn vị sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "9",
+    "title": "The Wildlife of America's National Parks",
+    "year": 2024,
+    "runtime": "220 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Thiên nhiên",
+      "Khám phá",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "r10g5gERB04",
+    "poster_path": "",
+    "overview": "Hành trình khám phá vẻ đẹp hùng vĩ và hệ sinh thái phong phú tại các vườn quốc gia nổi tiếng của Hoa Kỳ qua ống kính National Geographic.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@NatGeo",
+    "credit": "National Geographic · Official Release",
+    "sourceUrl": "https://www.youtube.com/watch?v=r10g5gERB04",
+    "casts": [
+      {
+        "name": "National Geographic",
+        "role": "Đơn vị sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "10",
+    "title": "Nature's Most Spectacular Moments in 4K",
+    "year": 2026,
+    "runtime": "120 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Thiên nhiên",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "bObwpL68f-M",
+    "poster_path": "",
+    "overview": "Tuyển tập những khoảnh khắc thiên nhiên ngoạn mục nhất hành tinh ở độ phân giải 4K do BBC Earth ghi hình.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@bbcearth",
+    "credit": "BBC Earth · Official 4K Documentary",
+    "sourceUrl": "https://www.youtube.com/watch?v=bObwpL68f-M",
+    "casts": [
+      {
+        "name": "BBC Earth",
+        "role": "Đơn vị sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "11",
+    "title": "Nobody & Goliath: 9-Day Sierra Nevada Ridge Climb",
+    "year": 2026,
+    "runtime": "52 phút",
+    "category": "Phim tài liệu & Phiêu lưu thực tế",
+    "genres": [
+      "Phiêu lưu",
+      "Thể thao",
+      "Tài liệu"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "elc_fkX8hos",
+    "poster_path": "",
+    "overview": "Phim tài liệu thể thao ngoài trời theo chân Tanner Wanish và Michael Vaill trong hành trình 9 ngày chinh phục hơn 60 đỉnh núi dãy Sierra Nevada.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/watch?v=elc_fkX8hos",
+    "credit": "Fusis Films · Official Full Film",
+    "sourceUrl": "https://www.youtube.com/watch?v=elc_fkX8hos",
+    "casts": [
+      {
+        "name": "Tanner Wanish",
+        "role": "Vận động viên leo núi"
+      },
+      {
+        "name": "Michael Vaill",
+        "role": "Vận động viên leo núi"
+      },
+      {
+        "name": "Fusis Films",
+        "role": "Đơn vị sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "12",
+    "title": "Doraemon Mùa 14 (Lồng tiếng)",
+    "year": 2026,
+    "runtime": "24 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Hoạt hình",
+      "Gia đình",
+      "Hài hước"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "-l-HZXD59vI",
+    "poster_path": "",
+    "overview": "Doraemon mang bảo bối kỳ diệu giúp Nobita cùng nhóm bạn biến khu đất quen thuộc thành công viên giải trí trong mơ Nobita Land.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@POPSKids",
+    "credit": "POPS Kids · Bản Lồng Tiếng Chính Thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=-l-HZXD59vI",
+    "casts": [
+      {
+        "name": "Fujiko F. Fujio",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "Shin-Ei Animation",
+        "role": "Studio"
+      },
+      {
+        "name": "POPS Kids",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 686,
+        "title": "Tập 686: Đèn ma khói",
+        "youtubeKey": "o7NqJ-trUDc"
+      },
+      {
+        "ep": 687,
+        "title": "Tập 687: Kem người sói",
+        "youtubeKey": "C_Wt5jFtOQs"
+      },
+      {
+        "ep": 688,
+        "title": "Tập 688: Nobita Land",
+        "youtubeKey": "-l-HZXD59vI"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "13",
+    "title": "Haikyu!! (Vietsub)",
+    "year": 2026,
+    "runtime": "24 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Thể thao",
+      "Học đường"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "S5BNpuGncTw",
+    "poster_path": "",
+    "overview": "Cậu học sinh vóc dáng nhỏ bé Shoyo Hinata mang ước mơ trở thành ngôi sao bóng chuyền và quyết tâm thi đấu hết mình tại giải đấu học đường.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@AniOneVietnam",
+    "credit": "Ani-One Vietnam · Bản quyền chính thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=S5BNpuGncTw",
+    "casts": [
+      {
+        "name": "Haruichi Furudate",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "Production I.G",
+        "role": "Studio"
+      },
+      {
+        "name": "Ani-One Vietnam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "S5BNpuGncTw"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "D3B3T53ssqc"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "14",
+    "title": "Ẩm thực dã ngoại tại dị giới (Lồng tiếng)",
+    "year": 2025,
+    "runtime": "24 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Phiêu lưu",
+      "Hài hước"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "gwb3yWo-B00",
+    "poster_path": "",
+    "overview": "Nhân viên văn phòng Mukoda bước sang thế giới kỳ ảo với kỹ năng mua sắm siêu thị trực tuyến và trổ tài nấu ăn chinh phục bạn đồng hành.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@MuseVi%E1%BB%87tNam",
+    "credit": "Muse Việt Nam · Bản Lồng Tiếng Chính Thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=gwb3yWo-B00",
+    "casts": [
+      {
+        "name": "Ren Eguchi",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "MAPPA",
+        "role": "Studio"
+      },
+      {
+        "name": "Muse Việt Nam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "gwb3yWo-B00"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "FXuyTO6O3g8"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 3",
+        "youtubeKey": "j9TJ41mqK5I"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "15",
+    "title": "Dr. STONE (Lồng tiếng)",
+    "year": 2023,
+    "runtime": "24 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Khoa học",
+      "Phiêu lưu"
+    ],
+    "ageRating": "K",
+    "minAge": 10,
+    "youtubeKey": "Bh81BzN7k90",
+    "poster_path": "",
+    "overview": "Sau khi toàn nhân loại bị hóa đá suốt hàng nghìn năm, thiên tài khoa học trẻ Senku thức tỉnh và dùng tri thức khoa học dựng lại nền văn minh.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@AniOneVietnam",
+    "credit": "Ani-One Vietnam · Bản Lồng Tiếng Chính Thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=Bh81BzN7k90",
+    "casts": [
+      {
+        "name": "Riichiro Inagaki",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "TMS Entertainment",
+        "role": "Studio"
+      },
+      {
+        "name": "Ani-One Vietnam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1: Thế Giới Đá",
+        "youtubeKey": "Bh81BzN7k90"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2: Vua Của Thế Giới Đá",
+        "youtubeKey": "UhCIvfLHCxQ"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 3: Vũ Khí Khoa Học",
+        "youtubeKey": "RruuCu0fUpo"
+      },
+      {
+        "ep": 4,
+        "title": "Tập 4: Đốt Tín Hiệu Khói",
+        "youtubeKey": "rPBjSfp8Few"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "16",
+    "title": "SPY×FAMILY (Lồng tiếng)",
+    "year": 2023,
+    "runtime": "292 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Gia đình",
+      "Hài hước",
+      "Hành động"
+    ],
+    "ageRating": "K",
+    "minAge": 10,
+    "youtubeKey": "RXHGMlHZFvE",
+    "poster_path": "",
+    "overview": "Điệp viên Twilight lập một gia đình đặc biệt cùng cô bé ngoại cảm Anya và nữ sát thủ Yor trong hành trình bảo vệ hòa bình thế giới.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@MuseVi%E1%BB%87tNam",
+    "credit": "Muse Việt Nam · Trọn bộ Lồng tiếng chính thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=RXHGMlHZFvE",
+    "casts": [
+      {
+        "name": "Tatsuya Endo",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "WIT STUDIO & CloverWorks",
+        "role": "Studio"
+      },
+      {
+        "name": "Muse Việt Nam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "rSKunCzOows"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "tw34XM-LGzo"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 3",
+        "youtubeKey": "BeSyI9PpQvc"
+      },
+      {
+        "ep": 4,
+        "title": "Trọn bộ Tập 01–12",
+        "youtubeKey": "RXHGMlHZFvE"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "17",
+    "title": "Frieren – Pháp sư tiễn táng",
+    "year": 2023,
+    "runtime": "102 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Giả tưởng",
+      "Phiêu lưu"
+    ],
+    "ageRating": "T13",
+    "minAge": 13,
+    "youtubeKey": "u0t4jAlRA4M",
+    "poster_path": "",
+    "overview": "Sau chuyến phiêu lưu cùng nhóm anh hùng, nữ pháp sư tộc Elf bất tử Frieren bắt đầu hành trình mới để trân trọng từng khoảnh khắc bên con người.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@MuseVi%E1%BB%87tNam",
+    "credit": "Muse Việt Nam · Vietsub chính thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=u0t4jAlRA4M",
+    "casts": [
+      {
+        "name": "Kanehito Yamada",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "Madhouse",
+        "role": "Studio"
+      },
+      {
+        "name": "Muse Việt Nam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1 (Lồng tiếng)",
+        "youtubeKey": "woguCcbBCSI"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 3 (Lồng tiếng)",
+        "youtubeKey": "TojXb-Swv6M"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 01–04 (Vietsub gộp)",
+        "youtubeKey": "u0t4jAlRA4M"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "18",
+    "title": "BLUE LOCK (Lồng tiếng)",
+    "year": 2026,
+    "runtime": "25 phút",
+    "category": "Anime bản quyền (Vietsub & Lồng tiếng)",
+    "genres": [
+      "Anime",
+      "Thể thao",
+      "Hành động"
+    ],
+    "ageRating": "T13",
+    "minAge": 13,
+    "youtubeKey": "wAxQfF0Jl8I",
+    "poster_path": "",
+    "overview": "300 tiền đạo trẻ xuất sắc nhất Nhật Bản bước vào trại huấn luyện Blue Lock để tìm ra chân sút xuất sắc nhất cho đội tuyển quốc gia.",
+    "license": "Official Licensed Free Stream (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@AniOneVietnam",
+    "credit": "Ani-One Vietnam · Bản Lồng Tiếng Chính Thức",
+    "sourceUrl": "https://www.youtube.com/watch?v=wAxQfF0Jl8I",
+    "casts": [
+      {
+        "name": "Muneyuki Kaneshiro",
+        "role": "Tác giả gốc"
+      },
+      {
+        "name": "Eight Bit",
+        "role": "Studio"
+      },
+      {
+        "name": "Ani-One Vietnam",
+        "role": "Nhà phát hành VN"
+      }
+    ],
+    "episodes": [
+      {
+        "ep": 1,
+        "title": "Tập 1",
+        "youtubeKey": "wAxQfF0Jl8I"
+      },
+      {
+        "ep": 2,
+        "title": "Tập 2",
+        "youtubeKey": "OQMQJl8qFa0"
+      },
+      {
+        "ep": 3,
+        "title": "Tập 3",
+        "youtubeKey": "HkupIJ65gHs"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "19",
+    "title": "THE SPIDER WITHIN: A Spider-Verse Story",
+    "year": 2024,
+    "runtime": "7 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Khoa học viễn tưởng",
+      "Truyền cảm hứng"
+    ],
+    "ageRating": "K",
+    "minAge": 10,
+    "youtubeKey": "FcGPpwFdE1Y",
+    "poster_path": "",
+    "overview": "Phim ngắn chính thức thuộc vũ trụ Spider-Verse kể về cậu học sinh Miles Morales vượt qua áp lực học tập, gia đình và nỗi lo âu tuổi thiếu niên.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@SonyPicturesAnimation",
+    "credit": "Sony Pictures Animation & Kevin Love Fund",
+    "sourceUrl": "https://www.youtube.com/watch?v=FcGPpwFdE1Y",
+    "casts": [
+      {
+        "name": "Jarelle Dampier",
+        "role": "Đạo diễn"
+      },
+      {
+        "name": "Khaila Amazan",
+        "role": "Biên kịch"
+      },
+      {
+        "name": "Sony Pictures Animation",
+        "role": "Studio"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "20",
+    "title": "Project Gold",
+    "year": 2024,
+    "runtime": "4 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Nghệ thuật",
+      "Truyền cảm hứng"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "nV_awXI9XJY",
+    "poster_path": "",
+    "overview": "Tác phẩm hoạt hình phong cách tranh sơn dầu kỹ thuật số năm 2024 của Blender Studio trình diễn kỹ thuật dựng hình nghệ thuật hiện đại.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "© Blender Studio | studio.blender.org",
+    "sourceUrl": "https://www.youtube.com/watch?v=nV_awXI9XJY",
+    "casts": [
+      {
+        "name": "Blender Studio",
+        "role": "Đơn vị sản xuất"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "21",
+    "title": "Wing It!",
+    "year": 2023,
+    "runtime": "4 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Hài hước",
+      "Khoa học viễn tưởng"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "u9lj-c29dxI",
+    "poster_path": "images/posters/wing-it.jpg",
+    "overview": "Một chú mèo kỹ sư cầu toàn và chú chó mê làm phi công vô tình kích hoạt con tàu vũ trụ tự chế bay thẳng lên quỹ đạo.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "© Blender Studio | studio.blender.org",
+    "sourceUrl": "https://studio.blender.org/projects/wing-it/",
+    "casts": [
+      {
+        "name": "Rik Schutte",
+        "role": "Đạo diễn"
+      },
+      {
+        "name": "Blender Studio",
+        "role": "Studio"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "22",
+    "title": "WHILE WATCHING WHALES",
+    "year": 2026,
+    "runtime": "7 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Phiêu lưu",
+      "Gia đình"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "kP_3FNa3FT4",
+    "poster_path": "",
+    "overview": "Trên hòn đảo nơi cá voi được xem là những vị thần hộ mệnh, một cậu bé nhút nhát đang sửa chiếc máy bay cũ tình cờ kết bạn với vị khách nhỏ tuổi.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@gobelins",
+    "credit": "GOBELINS Paris · Animation Short Film 2026",
+    "sourceUrl": "https://www.youtube.com/watch?v=kP_3FNa3FT4",
+    "casts": [
+      {
+        "name": "GOBELINS Paris",
+        "role": "Học viện Hoạt hình"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "23",
+    "title": "DANCE ★ DANCE ★ EVOLUTION",
+    "year": 2026,
+    "runtime": "8 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Âm nhạc",
+      "Học đường"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "zIpf5nzUrn0",
+    "poster_path": "",
+    "overview": "Cô bạn cuối cấp Rin đứng trước lựa chọn nghề nghiệp của gia đình nhưng vẫn quyết tâm theo đuổi đam mê âm nhạc và vũ đạo đầy sắc màu.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@gobelins",
+    "credit": "GOBELINS Paris · Animation Short Film 2026",
+    "sourceUrl": "https://www.youtube.com/watch?v=zIpf5nzUrn0",
+    "casts": [
+      {
+        "name": "GOBELINS Paris",
+        "role": "Học viện Hoạt hình"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "24",
+    "title": "ABOUT RAINBOWS",
+    "year": 2026,
+    "runtime": "7 phút",
+    "category": "Hoạt hình hiện đại quốc tế",
+    "genres": [
+      "Hoạt hình",
+      "Nghệ thuật",
+      "Gia đình"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "XoAdwRk7ANo",
+    "poster_path": "",
+    "overview": "Nhạc công Bobby lên đường theo đuổi cầu vồng kỳ diệu để tìm lại cây đàn quý giá của mình trong một chuyến phiêu lưu rực rỡ sắc màu.",
+    "license": "Official Free Release (YouTube)",
+    "licenseUrl": "https://www.youtube.com/@gobelins",
+    "credit": "GOBELINS Paris · Animation Short Film 2026",
+    "sourceUrl": "https://www.youtube.com/watch?v=XoAdwRk7ANo",
+    "casts": [
+      {
+        "name": "GOBELINS Paris",
+        "role": "Học viện Hoạt hình"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "25",
+    "title": "Big Buck Bunny",
+    "year": 2008,
+    "runtime": "10 phút",
+    "category": "Phim mở giấy phép CC BY",
+    "genres": [
+      "Hoạt hình",
+      "Hài hước",
+      "Thiên nhiên"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "aqz-KE-bpKQ",
+    "poster_path": "images/posters/big-buck-bunny.jpg",
+    "overview": "Chú thỏ khổng lồ hiền lành thức dậy giữa khu rừng buổi sớm và tìm cách đối phó hài hước với nhóm sóc bay tinh nghịch.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "© Blender Foundation | peach.blender.org",
+    "sourceUrl": "https://studio.blender.org/projects/big-buck-bunny/",
+    "casts": [
+      {
+        "name": "Sacha Goedegebure",
+        "role": "Đạo diễn"
+      },
+      {
+        "name": "Blender Foundation",
+        "role": "Studio"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "26",
+    "title": "Spring",
+    "year": 2019,
+    "runtime": "8 phút",
+    "category": "Phim mở giấy phép CC BY",
+    "genres": [
+      "Hoạt hình",
+      "Phiêu lưu",
+      "Giả tưởng"
+    ],
+    "ageRating": "P",
+    "minAge": 0,
+    "youtubeKey": "WhWc3b3KhnY",
+    "poster_path": "images/posters/spring.jpg",
+    "overview": "Cô bé chăn cừu cùng chú chó nhỏ băng qua vùng núi sương mù để đánh thức mùa xuân và nối tiếp vòng tuần hoàn của thiên nhiên.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "© Blender Foundation | studio.blender.org/spring",
+    "sourceUrl": "https://studio.blender.org/projects/spring/",
+    "casts": [
+      {
+        "name": "Andy Goralczyk",
+        "role": "Đạo diễn"
+      },
+      {
+        "name": "Blender Studio",
+        "role": "Studio"
+      }
+    ]
+  },
+  {
+    "catalogVersion": "v2.2",
+    "id": "27",
+    "title": "Hero",
+    "year": 2018,
+    "runtime": "4 phút",
+    "category": "Phim mở giấy phép CC BY",
+    "genres": [
+      "Hoạt hình",
+      "Phiêu lưu",
+      "Hành động"
+    ],
+    "ageRating": "K",
+    "minAge": 10,
+    "youtubeKey": "pKmSdY56VtY",
+    "poster_path": "images/posters/hero.jpg",
+    "overview": "Tác phẩm hoạt hình kết hợp nét vẽ 2D Grease Pencil trong không gian 3D kể về cuộc chạm trán kịch tính trên vách núi cao.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "© Blender Foundation | studio.blender.org",
+    "sourceUrl": "https://studio.blender.org/projects/hero/",
+    "casts": [
+      {
+        "name": "Daniel Martinez Lara",
+        "role": "Đạo diễn"
+      },
+      {
+        "name": "Blender Studio",
+        "role": "Studio"
+      }
+    ]
+  }
+]

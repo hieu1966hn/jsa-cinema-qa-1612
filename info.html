@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông tin phim – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div id="navAccountArea" class="nav-links"></div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <div id="infoStatusBanner" class="status-banner hidden" role="status" style="margin-bottom: 18px;"></div>
+
+    <section class="detail-header-card">
+      <img id="infoPoster" src="./images/default-poster.svg" alt="Khung hình phim" class="detail-poster">
+      <div class="detail-info">
+        <h1 id="infoTitle">Đang tải thông tin phim...</h1>
+        <p id="infoMeta" class="detail-year"></p>
+        <div id="infoGenres" class="genre-badges"></div>
+        <p id="infoOverview" class="detail-overview"></p>
+        <div class="hero-actions">
+          <a id="btnWatchNow" href="./watch.html" class="btn btn-primary">▶ Xem phim ngay</a>
+          <button type="button" id="btnWatchlist" class="btn btn-secondary">+ Lưu vào Xem sau</button>
+          <a href="./index.html" class="btn btn-secondary">← Danh sách phim</a>
+        </div>
+        <p id="watchlistMsg" class="sc-wl-msg" style="color: var(--on-dark-muted);"></p>
+      </div>
+    </section>
+
+    <section id="episodesSection" class="casts-section hidden">
+      <div class="section-heading">
+        <h2>Danh sách tập</h2>
+        <span id="episodeCountLabel" class="count-label"></span>
+      </div>
+      <div id="episodeList" class="episode-list"></div>
+    </section>
+
+    <section class="casts-section">
+      <div class="section-heading">
+        <h2>Đội ngũ &amp; Diễn viên</h2>
+      </div>
+      <div id="castsGrid" class="casts-grid"></div>
+    </section>
+
+    <section class="similar-section">
+      <div class="section-heading">
+        <h2>Phim tương tự</h2>
+      </div>
+      <div id="similarGrid" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Kho phim học tập hợp lệ &amp; lọc độ tuổi tại local (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/info.js"></script>
+</body>
+</html>

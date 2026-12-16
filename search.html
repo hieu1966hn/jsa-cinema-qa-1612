@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tìm kiếm phim – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div id="navAccountArea" class="nav-links"></div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <section class="toolbar-section" aria-label="Tìm kiếm phim nâng cao">
+      <div class="section-heading">
+        <h2>Tìm kiếm phim</h2>
+        <span id="searchCountLabel" class="count-label">Nhập tên phim, thể loại hoặc diễn viên/kênh phát hành</span>
+      </div>
+      <form id="searchPageForm" class="search-row" method="get">
+        <input type="text" id="searchQueryInput" name="q" class="input-dark" placeholder="Ví dụ: NASA, VTV, Doraemon, Spider, Blender..." autocomplete="off">
+        <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+        <a href="./index.html" class="btn btn-secondary">← Trang chủ</a>
+      </form>
+    </section>
+
+    <section class="catalog-section">
+      <div id="searchResultGrid" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Kho phim học tập hợp lệ &amp; lọc độ tuổi tại local (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/search.js"></script>
+</body>
+</html>

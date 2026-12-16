@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tài khoản – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div class="nav-links">
+        <a href="./index.html" class="btn btn-secondary btn-small">← Danh sách phim</a>
+        <div id="navAccountArea" class="nav-links"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <section class="sc-profile">
+      <div class="panel-card sc-pf-card">
+        <img src="./images/default-avatar.svg" alt="Ảnh đại diện mặc định" class="sc-pf-avatar">
+        <h1 id="pfName" class="sc-pf-name"></h1>
+        <p id="pfEmail" class="count-label"></p>
+        <div class="sc-stats">
+          <a href="./watchlist.html"><b id="statWatchlist">0</b><span>Phim đã lưu</span></a>
+          <div><b id="statRatings">0</b><span>Phim đã chấm</span></div>
+          <div><b id="statComments">0</b><span>Bình luận</span></div>
+        </div>
+      </div>
+
+      <div class="sc-pf-main">
+        <div class="panel-card">
+          <h2>Thông tin hiển thị</h2>
+          <p class="demo-warning">Chỉ để học: tài khoản lưu trong localStorage của trình duyệt này, không mã hóa. Email dùng làm mã tài khoản nên không đổi được.</p>
+          <form id="profileForm" novalidate>
+            <div class="auth-group">
+              <label for="pfInputName" class="field-label">Tên hiển thị (từ 6 ký tự)</label>
+              <input type="text" id="pfInputName" class="input-dark">
+            </div>
+            <p id="pfError" class="auth-error"></p>
+            <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+            <p id="pfMsg" class="count-label" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="panel-card">
+          <h2>Bình luận của tôi</h2>
+          <div id="myComments" class="comment-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Tất cả nội dung phim thuộc giấy phép mở CC BY của Blender Foundation / Blender Studio (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/profile.js"></script>
+</body>
+</html>

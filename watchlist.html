@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Xem sau – MindX Cinema</title>
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div class="nav-links">
+        <a href="./index.html" class="btn btn-secondary btn-small">← Danh sách phim</a>
+        <div id="navAccountArea" class="nav-links"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <section class="catalog-section">
+      <div class="section-heading">
+        <h2>Xem sau</h2>
+        <span class="sc-row-inline"><span id="watchlistCount" class="count-label"></span>
+        <button type="button" id="btnClearWatchlist" class="btn btn-secondary btn-small">Xóa hết</button></span>
+      </div>
+      <div id="watchlistGrid" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Tất cả nội dung phim thuộc giấy phép mở CC BY của Blender Foundation / Blender Studio (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/watchlist.js"></script>
+</body>
+</html>

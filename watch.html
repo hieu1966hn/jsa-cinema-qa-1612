@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xem phim – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/features.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <div id="navAccountArea" class="nav-links"></div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <div id="detailStatusBanner" class="status-banner hidden" role="status" style="margin-bottom: 18px;"></div>
+
+    <div class="watch-layout">
+      <div>
+        <section class="player-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;">
+            <h1 id="detailTitle" style="font-size: 24px;">Đang tải trình phát phim...</h1>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a id="backToInfoLink" href="./index.html" class="btn btn-secondary btn-small">← Chi tiết phim</a>
+              <button type="button" id="btnWatchlist" class="btn btn-secondary btn-small">+ Lưu vào Xem sau</button>
+            </div>
+          </div>
+          <p id="detailYear" class="count-label" style="margin-bottom: 10px;"></p>
+          <p id="detailOverview" style="margin-bottom: 14px; color: var(--ink-75);"></p>
+          <p id="watchlistMsg" class="sc-wl-msg" style="margin-bottom: 12px;"></p>
+
+          <div id="playerFrameBox" class="video-16x9">
+            <iframe
+              id="youtubeIframe"
+              src="about:blank"
+              title="Trình phát MindX Cinema"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div id="episodePickerBox" class="episode-panel hidden"></div>
+
+          <div id="creditBox" class="credit-box"></div>
+        </section>
+
+        <section class="interaction-grid">
+          <div class="panel-card">
+            <h2>Chấm điểm bộ phim (Rating)</h2>
+            <p id="ratingAverage" class="sc-rating-avg">Chưa có lượt chấm</p>
+            <p class="count-label">Mỗi tài khoản chấm 1 lần cho mỗi phim (chấm lại sẽ thay điểm cũ).</p>
+            <div id="starRow" class="star-row"></div>
+            <p id="ratingStatusText" class="comment-text"></p>
+          </div>
+
+          <div class="panel-card">
+            <h2>Bình luận của người xem</h2>
+            <p id="commentLoginNote" class="sc-login-note hidden">Em cần <a id="commentLoginLink" href="./login.html">đăng nhập</a> để viết bình luận.</p>
+            <form id="commentForm" class="comment-form" autocomplete="off">
+              <input type="text" id="commentInput" class="input-dark" required>
+              <button type="submit" class="btn btn-primary">Gửi bình luận</button>
+            </form>
+            <div id="commentList" class="comment-list"></div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="watch-sidebar">
+        <div class="section-heading" style="margin-bottom: 8px;">
+          <h2 style="font-size: 18px;">Phim tương tự</h2>
+        </div>
+        <div id="similarSidebarList" class="similar-sidebar-list"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2027 MindX Cinema · Kho phim học tập hợp lệ &amp; lọc độ tuổi tại local (xem CREDITS.md)
+    </div>
+  </footer>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/account.js"></script>
+  <script src="./scripts/movies-loader.js"></script>
+  <script src="./scripts/navbar.js"></script>
+  <script src="./scripts/watch.js"></script>
+</body>
+</html>

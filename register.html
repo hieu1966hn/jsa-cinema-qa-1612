@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản Demo – MindX Cinema</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./images/logo-cinema.svg" alt="MindX Cinema" class="brand-logo">
+      </a>
+      <a href="./index.html" class="btn btn-secondary btn-small">← Về trang chủ</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card">
+      <h1>Đăng ký tài khoản</h1>
+      <p class="demo-warning">
+        Đây là tài khoản demo, không dùng mật khẩu thật của em. Chỉ sử dụng email giả lập (ví dụ: hocvien@vidu.com).
+      </p>
+
+      <form id="registerForm" autocomplete="off" novalidate>
+        <div class="auth-group">
+          <label for="username" class="field-label">Tên hiển thị (tối thiểu 6 ký tự)</label>
+          <input type="text" id="username" class="input-dark" placeholder="Ví dụ: khoimay14" required>
+        </div>
+
+        <div class="auth-group">
+          <label for="email" class="field-label">Email giả lập</label>
+          <input type="email" id="email" class="input-dark" placeholder="Ví dụ: khoimay@vidu.com" required>
+        </div>
+
+        <div class="auth-group">
+          <label for="password" class="field-label">Mật khẩu demo (tối thiểu 6 ký tự)</label>
+          <input type="password" id="password" class="input-dark" autocomplete="new-password" placeholder="Nhập mật khẩu giả lập" required>
+        </div>
+
+        <p id="registerError" class="auth-error"></p>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Tạo tài khoản Demo</button>
+      </form>
+
+      <p class="auth-switch">
+        Đã có tài khoản demo? <a href="./login.html">Đăng nhập ngay</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2027 MindX Cinema · Kho phim hoạt hình giấy phép mở Blender Studio</div>
+  </footer>
+
+  <script src="./scripts/register.js"></script>
+</body>
+</html>
