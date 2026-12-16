@@ -2,7 +2,7 @@
 // Bảo mật:
 // 1) Khóa nhập ở <input type="password" autocomplete="off">, chỉ giữ trong biến cục bộ (RAM), không lưu localStorage/cookie.
 // 2) Gửi khóa qua HTTP Header "x-goog-api-key", TUYỆT ĐỐI KHÔNG gắn ?key= lên URL.
-// 3) Có Chế độ Demo tự bật khi ô khóa trống hoặc khi chạy trên *.github.io (nếu chưa nhập khóa).
+// 3) Có Chế độ Demo tự bật khi ô khóa trống, kể cả trên GitHub Pages.
 
 const THONG_BAO_DU_PHONG_AI = "Chưa gợi ý được, mời chọn thể loại";
 
@@ -41,10 +41,10 @@ function capNhatNhanCheDoAi() {
   const trenGithubPages = window.location.hostname.indexOf(".github.io") !== -1;
   const coKhoaNhapVao = oKhoa && oKhoa.value.trim() !== "";
 
-  if (trenGithubPages) {
-    nhanCheDo.textContent = "Chế độ Demo (Tự bật mặc định trên *.github.io)";
-  } else if (coKhoaNhapVao) {
+  if (coKhoaNhapVao) {
     nhanCheDo.textContent = "Chế độ: Gọi Gemini API trực tiếp (RAM)";
+  } else if (trenGithubPages) {
+    nhanCheDo.textContent = "Chế độ Demo (Tự bật mặc định trên *.github.io)";
   } else {
     nhanCheDo.textContent = "Chế độ Demo (Tự bật khi ô khóa trống)";
   }
@@ -198,9 +198,7 @@ function goiAiTheoTamTrang() {
     return;
   }
 
-  const trenGithubPages = window.location.hostname.indexOf(".github.io") !== -1;
-  // Tự bật Chế độ Demo khi ô khóa để trống hoặc khi chạy trên *.github.io
-  if (khoaTamThoi === "" || trenGithubPages) {
+  if (khoaTamThoi === "") {
     chayGoiYDemo();
     return;
   }
@@ -247,12 +245,23 @@ function goiAiTheoTamTrang() {
   })
     .then(function (phanHoi) {
       if (!phanHoi.ok) {
-        throw new Error("HTTP " + String(phanHoi.status));
+        let thongBao = THONG_BAO_DU_PHONG_AI;
+        if (phanHoi.status === 400 || phanHoi.status === 401 || phanHoi.status === 403) {
+          thongBao = thongBao + ". Khóa AI không hợp lệ, kiểm tra lại khóa trong Google AI Studio";
+        } else if (phanHoi.status === 429) {
+          thongBao = thongBao + ". Đã hết lượt gọi AI, thử lại sau ít phút";
+        }
+        hienPhanHoiAi(thongBao);
+        return;
       }
       return phanHoi.json();
+    }, function () {
+      hienPhanHoiAi(THONG_BAO_DU_PHONG_AI + ". Không kết nối được AI, kiểm tra mạng");
     })
     .then(function (duLieuJson) {
-      console.log("Phản hồi JSON từ Gemini:", duLieuJson);
+      if (duLieuJson === undefined) {
+        return;
+      }
       let chuoiNoiDung = "";
       if (
         duLieuJson &&
@@ -266,8 +275,7 @@ function goiAiTheoTamTrang() {
       }
       xuLyChuoiJsonTraVe(chuoiNoiDung, nguonPhim, false);
     })
-    .catch(function (loi) {
-      console.log("Lỗi khi gọi dịch vụ AI:", loi);
+    .catch(function () {
       hienPhanHoiAi(THONG_BAO_DU_PHONG_AI);
     });
 }
